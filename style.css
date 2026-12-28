@@ -219,3 +219,7 @@ input,select{border:2px solid #5aa3c7}
 .exs .en{font-size:19px;line-height:1.4;font-weight:500}.exs .en b{font-weight:600}.exs .ru{grid-column:1/-1}.exs .why{grid-column:1/-1;color:var(--dim);font-size:15px}.exs button{width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--mint)}.exs svg{width:22px;height:22px;display:block}
 .memo h3,.memo b{color:#1f5c0c}
 .look .near{right:auto;left:10px;height:50%}
+.fb>b+.row{margin-top:58px}.fb>b+span+.row{margin-top:24px}
+.tryb{flex-wrap:wrap}.tryb>span{flex:1 1 7em;min-width:min-content}.tryb small{white-space:normal}
+.fb{grid-template-columns:minmax(0,1fr)}.fb>span,.fb>small,.mean{overflow-wrap:anywhere;hyphens:auto}
+.mood{overflow:hidden}.mood svg{display:block;width:100%;height:100%}.mean{background:var(--solid);border-left:5px solid var(--org);border-radius:14px;padding:12px 16px;margin:0;font-size:17px;line-height:1.45}.mean span{display:block;font-size:14px;color:#3d5a6e}form .mean{margin-top:14px}
